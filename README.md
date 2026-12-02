@@ -20,6 +20,8 @@
 
 개발 과정에서는 **캐릭터, 전투, 스킬, 게임 진행 시스템을 기능별로 분리**했습니다. 스킬과 전투 설정은 ScriptableObject로 관리하고, 반복해서 등장하는 몬스터와 경험치 잼은 오브젝트 풀에서 재사용합니다.
 
+[![슬라임키우기 플레이 영상 썸네일](https://mjoon31.github.io/mjoon31/assets/resources/slime-raising/gameplay-poster.jpg)](https://mjoon31.github.io/mjoon31/projects/slime-raising/#gameplay)
+
 ## 📋 프로젝트 정보
 
 | 항목 | 내용 |
@@ -27,7 +29,8 @@
 | 프로젝트명 | 슬라임키우기 &#124; Slime Raising |
 | 개발 형태 | 개인 프로젝트 |
 | 담당 범위 | 게임 기획, 클라이언트 구현 |
-| 개발 기간 | 2026.03.18 ~ 2026.09.30 |
+| 최초 제작 기간 | 2026.03.18 ~ 2026.09.30 |
+| 후속 수정 | 2026.10.05 첫 실행 씬 진입, 2026.11.06 몬스터 방향 표시 |
 | 장르 | 2D 뱀서라이크 액션 로그라이크 RPG |
 | 플랫폼 | Android |
 | 엔진 | Unity 2022.3.60f1 |
