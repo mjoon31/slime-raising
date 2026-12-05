@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Assets/04_Images/Sprites/UI/Icon/AppIcon.png" width="220" alt="Slime Raising App Icon"/>
+  <img src="./Assets/04_Images/Sprites/UI/Icon/AppIcon.png" width="150" height="150" alt="Slime Raising App Icon"/>
 </p>
 
 <h1 align="center">슬라임키우기 | Slime Raising</h1>
