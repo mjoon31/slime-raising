@@ -49,7 +49,7 @@
 
 ## 🧩 대표 코드
 
-- [BattleManager](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Manager/BattleManager.cs)에서 전투의 시작과 진행을 확인합니다.
+- [BattleManager](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Manager/BattleManager.cs)는 전투를 시작하고 웨이브 진행을 관리합니다.
 - [SpawnManager](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Manager/SpawnManager.cs)는 몬스터를 종류별로 재사용합니다. 마지막 몬스터 반환과 풀 정리가 겹치지 않도록 다음 프레임에 풀을 제거합니다.
 - [DropManager](https://github.com/mjoon31/slime-raising/blob/main/Assets/02_Scripts/Manager/DropManager.cs)는 경험치 잼의 생성, 회수와 재사용을 관리합니다. [풀링 구조](https://github.com/mjoon31/slime-raising/wiki/12-Memory-and-Pooling)
 
@@ -62,4 +62,4 @@
 
 ## 📦 실행 환경과 공개 범위
 
-Unity 버전은 [ProjectVersion.txt](ProjectSettings/ProjectVersion.txt)에 기록되어 있습니다. [제외 목록](.gitignore)의 `Assets/00_ThirdParty/`에 해당하는 외부 자산은 별도로 준비해야 합니다. 공개 클론만으로 전체 게임의 실행은 확인되지 않았습니다.
+Unity 버전은 [ProjectVersion.txt](ProjectSettings/ProjectVersion.txt)에 기록되어 있습니다. 전체 프로젝트를 실행하려면 [공개 저장소에서 제외한](.gitignore) `Assets/00_ThirdParty/`의 외부 에셋을 별도로 준비해야 합니다.
