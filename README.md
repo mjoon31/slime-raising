@@ -4,14 +4,14 @@
 
 <h1 align="center">슬라임키우기 <small>| Slime Raising</small></h1>
 
-<p align="center"><strong>몬스터를 물리치고 스킬을 골라, 다음 전투에 나설 슬라임을 키웁니다.</strong></p>
+<p align="center"><strong>몬스터를 물리치고 스킬을 골라, 슬라임을 더 강화합니다.</strong></p>
 
 <p align="center">
-  <kbd>Android | 세로 화면</kbd> &nbsp; <kbd>개인 개발</kbd>
+  <kbd>Android | 세로 화면</kbd> &nbsp; <kbd>싱글 플레이</kbd> &nbsp; <kbd>개인 개발</kbd>
 </p>
 
 <p align="center"><strong>장르</strong> 2D 뱀서라이크 액션 로그라이크 RPG</p>
-<p align="center"><strong>담당 역할</strong> 게임 기획 | 전투·성장 시스템 구현 | 클라이언트 개발</p>
+<p align="center"><strong>담당 역할</strong> 게임 기획 | 전투, 성장 시스템 구현 | 클라이언트 개발</p>
 <p align="center"><strong>기술 스택</strong> Unity 2022.3.60f1 | C#</p>
 <p align="center"><strong>초기 제작 기간</strong> 2026.03.18 ~ 2026.09.30</p>
 
