@@ -20,7 +20,6 @@
 
 개발 과정에서는 **캐릭터, 전투, 스킬, 게임 진행 시스템을 기능별로 분리**했습니다. 스킬과 전투 설정은 ScriptableObject로 관리하고, 반복해서 등장하는 몬스터와 경험치 잼은 오브젝트 풀에서 재사용합니다.
 
-[![슬라임키우기 플레이 영상 썸네일](https://mjoon31.github.io/mjoon31/assets/resources/slime-raising/gameplay-poster.jpg)](https://mjoon31.github.io/mjoon31/projects/slime-raising/#gameplay)
 
 ## 📋 프로젝트 정보
 
