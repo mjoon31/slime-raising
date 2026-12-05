@@ -2,13 +2,28 @@
   <img src="./Assets/04_Images/Sprites/UI/Icon/AppIcon.png" width="150" height="150" alt="Slime Raising App Icon"/>
 </p>
 
-<h1 align="center">슬라임키우기 | Slime Raising</h1>
+<h1 align="center">슬라임키우기 <small>| Slime Raising</small></h1>
+
+<p align="center"><strong>몬스터를 물리치고 스킬을 골라, 다음 전투에 나설 슬라임을 키웁니다.</strong></p>
 
 <p align="center">
-  <strong>2D Mobile Action Roguelike RPG</strong>
+  <kbd>Android | 세로 화면</kbd> &nbsp; <kbd>개인 개발</kbd>
 </p>
 
-<p align="center"><a href="https://mjoon31.github.io/mjoon31/projects/slime-raising/">프로젝트 상세 소개</a> | <a href="https://mjoon31.github.io/mjoon31/projects/slime-raising/#gameplay">플레이 영상</a> | <a href="https://github.com/mjoon31/slime-raising/wiki">개발 위키</a></p>
+<p align="center"><strong>장르</strong> 2D 뱀서라이크 액션 로그라이크 RPG</p>
+<p align="center"><strong>담당 역할</strong> 게임 기획 | 전투·성장 시스템 구현 | 클라이언트 개발</p>
+<p align="center"><strong>기술 스택</strong> Unity 2022.3.60f1 | C#</p>
+<p align="center"><strong>초기 제작 기간</strong> 2026.03.18 ~ 2026.09.30</p>
+
+<p align="center">
+  <a href="https://mjoon31.github.io/mjoon31/projects/slime-raising/">프로젝트 상세 소개</a> &nbsp;|&nbsp;
+  <a href="https://mjoon31.github.io/mjoon31/projects/slime-raising/#gameplay">플레이 영상</a> &nbsp;|&nbsp;
+  <a href="https://mjoon31.github.io/mjoon31/projects/slime-raising/#resources">프로젝트 자료</a>
+  <br>
+  <a href="https://github.com/mjoon31/slime-raising/wiki">개발 위키</a> &nbsp;|&nbsp;
+  <a href="https://github.com/mjoon31/slime-raising/tree/main/Assets/02_Scripts">공개 코드 보기</a> &nbsp;|&nbsp;
+  <a href="https://github.com/mjoon31/slime-raising/issues">개발 이슈</a>
+</p>
 
 ---
 
